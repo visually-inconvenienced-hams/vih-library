@@ -1,0 +1,8 @@
+# Keep the pinned GitHub Actions in the link-check workflow up to date.
+# Dependabot proposes updates when a new release of a pinned action ships.
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "monthly"
